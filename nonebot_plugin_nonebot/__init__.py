@@ -10,7 +10,7 @@ __plugin_meta__ = PluginMetadata(
     description="完全匹配 #nb 时发送 NoneBot2 运行状态",
     usage="#nb",
     type="application",
-    homepage="https://github.com/LiteSuggarDEV/.nonebot_plugin_nonebot",
+    homepage="https://github.com/LiteSuggarDEV/nonebot_plugin_nonebot",
     supported_adapters=None,
 )
 

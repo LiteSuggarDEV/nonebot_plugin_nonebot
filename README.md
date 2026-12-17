@@ -1,4 +1,4 @@
-# .nonebot_plugin_nonebot
+# nonebot_plugin_nonebot
 
 完全匹配 `#nb` 时回复 NoneBot2 的运行状态。
 

@@ -9,9 +9,9 @@ dependencies = [
 ]
 
 [project.urls]
-"Homepage" = "https://github.com/LiteSuggarDEV/.nonebot_plugin_nonebot"
-"Source" = "https://github.com/LiteSuggarDEV/.nonebot_plugin_nonebot"
-"Issue Tracker" = "https://github.com/LiteSuggarDEV/.nonebot_plugin_nonebot/issues"
+"Homepage" = "https://github.com/LiteSuggarDEV/nonebot_plugin_nonebot"
+"Source" = "https://github.com/LiteSuggarDEV/nonebot_plugin_nonebot"
+"Issue Tracker" = "https://github.com/LiteSuggarDEV/nonebot_plugin_nonebot/issues"
 
 [build-system]
 requires = ["setuptools>=61"]
